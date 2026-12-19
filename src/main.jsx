@@ -7,7 +7,7 @@ import Maintenance from './pages/Maintenance.jsx'
 
 // Set to false to bring the full site back. While true, every route shows the
 // maintenance page and the real pages are left out of the production bundle.
-const MAINTENANCE_MODE = true
+const MAINTENANCE_MODE = false
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
